@@ -20,4 +20,4 @@ To install the plugin:
 
 ## Extending the Plugin
 
-There is currently one provided layout that comes with the plugin, labeled "Classic Layout". This layout is used by default when using the shortcode or widget. This layout should closely match the current layout for news items on [www.ucf.edu](http://www.ucf.edu). For more information on adding layouts, see the layout development page.
+There is currently one provided layout that comes with the plugin, labeled "Classic Layout". This layout is used by default when using the shortcode or widget. This layout should closely match the current layout for news items on [www.ucf.edu](http://www.ucf.edu). For more information on adding layouts, see the [layout development page](https://github.com/UCF/UCF-News-Plugin/wiki/Custom-Layouts).
