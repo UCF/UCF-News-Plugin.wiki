@@ -16,8 +16,8 @@ To install the plugin:
 
 **Include CSS**: When checked, the `ucf-news.min.css` file included with the plugin will be included on pages using the widget or shortcode.
 
-**Fallback Image**: The default layout includes an image next to each story. If an image is not available from the feed, this fallback image will be used. If no image is provided, the image tag will not be output, which could potentially result in some awkward layouts.
+**Fallback Image**: The classic layout includes an image next to each story. If an image is not available from the feed, this fallback image will be used. If no image is provided, the image tag will not be output, which could potentially result in some awkward layouts.
 
 ## Extending the Plugin
 
-There is currently one provided layout that comes with the plugin, labeled "Default Layout". This layout is (as the name implies) used by default when using the shortcode or widget. For more information on adding layouts, see the layout development page.
+There is currently one provided layout that comes with the plugin, labeled "Classic Layout". This layout is used by default when using the shortcode or widget. This layout should closely match the current layout for news items on [www.ucf.edu](http://www.ucf.edu). For more information on adding layouts, see the layout development page.
