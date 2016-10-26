@@ -157,7 +157,7 @@ This hook is responsible for adding the layout to the array of registered layout
 
 ```
 if ( ! function_exists( 'add_classic_layout' ) ) {
-	function add_classic_layouts( $layouts ) {
+	function add_classic_layout( $layouts ) {
 		$layouts['classic'] => 'Classic Layout'
 		return $layouts;
 	}
