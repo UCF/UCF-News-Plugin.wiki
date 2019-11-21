@@ -1,4 +1,4 @@
-The **UCF-News-Plugin** provides a standard set of tools for fetching and displaying news stories from [UCF Today](http://today.ucf.edu) on a WordPress site. It comes with a widget and shortcode for displaying stories, and currently a single default layout. Additional layouts can be added via code in the `functions.php` file or could be bundled in an additional plugin for distribution.
+The **UCF-News-Plugin** provides a standard set of tools for fetching and displaying news stories from [UCF Today](https://www.ucf.edu/news/) on a WordPress site. It comes with a widget and shortcode for displaying stories, and currently a single default layout. Additional layouts can be added via code in the `functions.php` file or could be bundled in an additional plugin for distribution.
 
 ## Installation Requirements
 
@@ -12,7 +12,7 @@ To install the plugin:
 
 ## Configuration Options
 
-**UCF News Feed URL**: The base URL of the [UCF News](http://today.ucf.edu) JSON feed.
+**UCF News Feed URL**: The base URL of the [UCF News](https://www.ucf.edu/news/) JSON feed.
 
 **Include CSS**: When checked, the `ucf-news.min.css` file included with the plugin will be included on pages using the widget or shortcode.
 
@@ -20,4 +20,4 @@ To install the plugin:
 
 ## Extending the Plugin
 
-There is currently one provided layout that comes with the plugin, labeled "Classic Layout". This layout is used by default when using the shortcode or widget. This layout should closely match the current layout for news items on [www.ucf.edu](http://www.ucf.edu). For more information on adding layouts, see the [layout development page](https://github.com/UCF/UCF-News-Plugin/wiki/Custom-Layouts).
+There is currently one provided layout that comes with the plugin, labeled "Classic Layout". This layout is used by default when using the shortcode or widget. This layout should closely match the current layout for news items on [www.ucf.edu](https://www.ucf.edu). For more information on adding layouts, see the [layout development page](https://github.com/UCF/UCF-News-Plugin/wiki/Custom-Layouts).
