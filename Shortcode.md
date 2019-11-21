@@ -22,3 +22,5 @@ All of the attributes available have defaults that will be used if they're not o
 | `topics` | Allows you to filter the results by topic. Enter the topic slug** | Blank (Will return articles from all topics) |
 | `limit` | The number of articles to display | 3 |
 | `offset` | The number of articles to skip in the feed. For example, set to 1 to skip the first article. | 0 |
+| `per_row` | The number of news items to show per row (for card layout only) | 3 |
+| `feed_url` | Allows the base URL for the feed to be overidden. | n/a (Uses plugin setting for feed URL) |
