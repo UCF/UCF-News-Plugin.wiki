@@ -14,11 +14,11 @@ It is possible to override some of the default settings by adding attributes to 
 
 All of the attributes available have defaults that will be used if they're not overridden.
 
-| _Option_ | _Description_ | _Default_ |
+| _Attribute_ | _Description_ | _Default_ |
 | -------- | ------------- | --------- |
-| Title | The title that is displayed above the news list | News |
-| Select Layout | The layout to use to display the news list* | classic |
-| Filter by sections | Allows you to filter the results by section. Enter the section slug** | Blank (Will return articles from all sections) |
-| Filter by topics | Allows you to filter the results by topic. Enter the topic slug** | Blank (Will return articles from all topics) |
-| Limit Results | The number of articles to display | 3 |
-| Offset Results | The number of articles to skip in the feed. For example, set to 1 to skip the first article. | 0 |
+| `title` | The title that is displayed above the news list | News |
+| `layout` | The layout to use to display the news list* | classic |
+| `sections` | Allows you to filter the results by section. Enter the section slug** | Blank (Will return articles from all sections) |
+| `topics` | Allows you to filter the results by topic. Enter the topic slug** | Blank (Will return articles from all topics) |
+| `limit` | The number of articles to display | 3 |
+| `offset` | The number of articles to skip in the feed. For example, set to 1 to skip the first article. | 0 |
