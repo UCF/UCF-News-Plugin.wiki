@@ -4,6 +4,10 @@ The **UCF-News-Plugin** provides a standard set of tools for fetching and displa
 
 Currently, the plugin does not have any plugin or javascript dependencies. Any dependencies for layouts should either be handled in the theme or bundled together with (or included by) a separate plugin.
 
+### Optional Dependencies
+
+Currently, the `classic` layout for the `external-stories` and `ucf-statements` shortcodes utilize classes from the [Athena Framework](https://ucf.github.io/Athena-Framework/) and do not have default styles provided by the plugin. If using an Athena based WordPress theme, these layouts will have styles associated with the framework. If not using an Athena based theme, styles will need to be provided using the general classes assigned to each element in the layout.
+
 To install the plugin:
 
 1. Upload the (unzipped) [plugin project] to the `/wp-content/plugins/` directory.
