@@ -20,7 +20,9 @@ All of the attributes available have defaults that will be used if they're not o
 | `layout` | The layout to use to display the news list* | classic |
 | `sections` | Allows you to filter the results by section (category). Enter one or more comma-separated section slugs. | Blank (Will return articles from all sections) |
 | `topics` | Allows you to filter the results by topic (tag). Enter one or more comma-separated topic slugs. | Blank (Will return articles from all topics) |
+| `search` | Allows you to filter the results by an arbitrary search query. | Blank (Will not perform a search query) |
 | `limit` | The number of articles to display | 3 |
 | `offset` | The number of articles to skip in the feed. For example, set to 1 to skip the first article. | 0 |
-| `per_row` | The number of news items to show per row (for card layout only) | 3 |
+| `per_row` | The number of news items to show per row (only applicable on layouts that support rows/columns) | 3 |
 | `feed_url` | Allows the base URL for the feed to be overidden. | n/a (Uses plugin setting for feed URL) |
+| `show_image` | Whether or not article thumbnails should be displayed (only applicable on layouts that support image display) | true |
