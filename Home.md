@@ -2,7 +2,7 @@ The **UCF-News-Plugin** provides a standard set of tools for fetching and displa
 
 ## Installation Requirements
 
-Currently, the plugin does not have any plugin or javascript dependencies. Any dependencies for layouts should either be handled in the theme or bundled together with (or included by) a separate plugin.
+Currently, the plugin does not have any plugin or javascript dependencies.
 
 ### Optional Dependencies
 
