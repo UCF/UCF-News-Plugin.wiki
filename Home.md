@@ -2,13 +2,13 @@ The **UCF-News-Plugin** provides a standard set of tools for fetching and displa
 
 ## Installation Requirements
 
+**Note:** as of v3.0.0, all layouts provided by this plugin require the [Athena Framework](https://github.com/UCF/Athena-Framework) v1.1.0+ in order to display as intended.  We recommend using this plugin with the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/) v0.7.2+, [UCF's Colleges Theme](https://github.com/UCF/Colleges-Theme/) v1.1.2+, or another theme that enqueues Athena's styles.  This plugin will not enqueue the Athena Framework.
+
+If you are not/cannot use a theme that includes Athena, you can [[define your own layout(s)|Custom-Layouts]] and styles in your theme as needed.
+
 Currently, the plugin does not have any plugin or javascript dependencies.
 
-### Optional Dependencies
-
-Currently, all the layouts included in the plugin for the `[ucf-news-feed]` shortcode require no additional dependencies.  However, the `classic` layout for the `[ucf-external-stories]` and `[ucf-statements]` shortcodes (documentation to come) utilize classes from the [Athena Framework](https://ucf.github.io/Athena-Framework/) and do not have default styles provided by the plugin. If using an Athena based WordPress theme, these layouts will have styles associated with the framework. If not using an Athena based theme, styles will need to be provided using the general classes assigned to each element in the layout.
-
-To install the plugin:
+### To install the plugin:
 
 1. Upload the (unzipped) [plugin project] to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the "Plugins" screen in the admin screen of your site.
@@ -17,7 +17,5 @@ To install the plugin:
 ## Configuration Options
 
 **UCF News Feed URL**: The base URL of the [UCF News](https://www.ucf.edu/news/) JSON feed.
-
-**Include CSS**: When checked, the `ucf-news.min.css` file included with the plugin will be included on pages using the widget or shortcode.
 
 **Fallback Image**: The classic layout includes an image next to each story. If an image is not available from the feed, this fallback image will be used. If no image is provided, the image tag will not be output, which could potentially result in some awkward layouts.
